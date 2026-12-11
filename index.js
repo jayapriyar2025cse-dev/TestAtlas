@@ -5,7 +5,7 @@ require('dotenv').config()
 let app = express()
 
 mongoose.connect(process.env.MONGO_URI)
-.then(()=>console.log("MongoDB connected"))
+.then(()=>console.log("Atlas connected"))
 .catch((err)=>{
     console.log(err)})
 
